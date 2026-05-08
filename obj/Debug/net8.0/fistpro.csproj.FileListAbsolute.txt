@@ -1,0 +1,14 @@
+Z:\c# 08052026\fistpro\bin\Debug\net8.0\fistpro.exe
+Z:\c# 08052026\fistpro\bin\Debug\net8.0\fistpro.deps.json
+Z:\c# 08052026\fistpro\bin\Debug\net8.0\fistpro.runtimeconfig.json
+Z:\c# 08052026\fistpro\bin\Debug\net8.0\fistpro.dll
+Z:\c# 08052026\fistpro\bin\Debug\net8.0\fistpro.pdb
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.AssemblyInfoInputs.cache
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.AssemblyInfo.cs
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.csproj.CoreCompileInputs.cache
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.dll
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\refint\fistpro.dll
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.pdb
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\fistpro.genruntimeconfig.cache
+Z:\c# 08052026\fistpro\obj\Debug\net8.0\ref\fistpro.dll

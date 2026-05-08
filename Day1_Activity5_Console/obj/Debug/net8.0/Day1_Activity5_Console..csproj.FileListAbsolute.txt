@@ -1,0 +1,14 @@
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\bin\Debug\net8.0\Day1_Activity5_Console..exe
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\bin\Debug\net8.0\Day1_Activity5_Console..deps.json
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\bin\Debug\net8.0\Day1_Activity5_Console..runtimeconfig.json
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\bin\Debug\net8.0\Day1_Activity5_Console..dll
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\bin\Debug\net8.0\Day1_Activity5_Console..pdb
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..GeneratedMSBuildEditorConfig.editorconfig
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..AssemblyInfoInputs.cache
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..AssemblyInfo.cs
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..csproj.CoreCompileInputs.cache
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..dll
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\refint\Day1_Activity5_Console..dll
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..pdb
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\Day1_Activity5_Console..genruntimeconfig.cache
+Z:\c# 08052026\fistpro\Day1_Activity5_Console\obj\Debug\net8.0\ref\Day1_Activity5_Console..dll
